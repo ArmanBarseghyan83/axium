@@ -18,7 +18,6 @@ const App = () => {
   const mainRef = useRef();
   const [showFloatingNav, setShowFloatingNav] = useState(true);
   const [siteYPostion, setSiteYPosition] = useState(0);
-  const [theme, setTheme] = useState(localStorage.getItem("theme"));
 
   // Show floating nav only if the page scrolled at least 20px
   const floatingNavToggleHandler = useCallback(() => {
@@ -35,24 +34,14 @@ const App = () => {
     setSiteYPosition(mainRef?.current?.getBoundingClientRect().y);
   }, [siteYPostion]);
 
-  // Switch theme between dark and light
-  const themeHandler = () => {
-    if (localStorage.getItem("theme") === "dark") {
-      localStorage.setItem("theme", "");
-    } else {
-      localStorage.setItem("theme", "dark");
-    }
-    setTheme(localStorage.getItem("theme"));
-  };
-
   useEffect(() => {
     const checkYPosition = setInterval(floatingNavToggleHandler, 2000);
     return () => clearInterval(checkYPosition);
   }, [floatingNavToggleHandler]);
 
   return (
-    <main ref={mainRef} className={theme}>
-      <Navbar onThemeHandler={themeHandler} theme={theme} />
+    <main ref={mainRef} >
+      <Navbar />
       <Header />
       <About />
       <Skills />

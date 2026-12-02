@@ -1,11 +1,10 @@
 nav {
   width: 100vw;
-  height: 7.5rem;
+  height: 5rem;
   display: grid;
   place-items: center;
-  background-color: var(--color-primary);
-  background-color: #0a0000;
-  border-bottom: #b8791b solid 0.2rem;
+  background-color: var(--color-background);
+  border-bottom: rgba(255, 255, 255, 0.363) solid 0.1rem;
   position: fixed;
   top: 0;
   left: 0;
@@ -21,15 +20,8 @@ nav {
   align-items: center;
 }
 
-.nav-container > a {
-  /* background-color: #000000; */
-  padding-left: 0;
-   
-}
-
 .nav-logo {
-  font-size: 2rem;
-  width: 12rem;
+  width: 10rem;
 }
 
 .nav-menu {
@@ -38,20 +30,13 @@ nav {
 }
 
 .nav-menu li {
-  font-size: 180%;
+  font-size: 1.1rem;
 }
 
 .nav-menu a.active,
 .nav-menu a:active,
 .nav-menu a:hover {
-  color: #b8791b;
-}
-
-#theme-icon {
-  background: transparent;
-  color: white;
-  font-size: 2rem;
-  cursor: pointer;
+  color: var(--color-primary);
 }
 
 @media screen and (max-width: 1024px) {
@@ -61,9 +46,6 @@ nav {
 }
 
 @media screen and (max-width: 600px) {
-  /* .nav-container > a {
-    width: 17rem;
-  } */
 
   .container.nav-container {
     padding-right: 2rem;

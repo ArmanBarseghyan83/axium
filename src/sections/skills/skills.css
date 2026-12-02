@@ -15,20 +15,6 @@
   gap: 1rem;
 }
 
-.service-icon {
-  background: var(--color-primary);
-  padding: 0.6rem;
-  border-radius: var(--border-radius-3);
-  font-size: 3rem;
-  color: var(--color-white);
-  transition: var(--transition);
-}
-
-.service:hover .service-icon {
-  background: var(--color-light);
-  color: var(--color-primary);
-}
-
 .service h4 {
   margin-bottom: 0.7rem;
 }

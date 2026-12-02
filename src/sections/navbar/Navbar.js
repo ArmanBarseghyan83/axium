@@ -1,11 +1,9 @@
 import React from "react";
-import Logo from "../../assets/image0 (1).png";
+import Logo from "../../assets/logo.png";
 import data from "./data";
-import { MdLightMode } from "react-icons/md";
-import { IoIosMoon } from "react-icons/io";
 import "./navbar.css";
 
-function Navbar({ onThemeHandler, theme }) {
+function Navbar() {
   return (
     <nav>
       <div className="container nav-container">
@@ -19,9 +17,7 @@ function Navbar({ onThemeHandler, theme }) {
             </li>
           ))}
         </ul>
-        <button id="theme-icon" onClick={onThemeHandler}>
-          {theme ? <MdLightMode /> : <IoIosMoon />}
-        </button>
+       
       </div>
     </nav>
   );

@@ -9,11 +9,12 @@
 }
 
 :root {
-  --color-primary: #0d2735;
-  --color-white: #ffffff;
+  --color-primary: #b8791b;
+  --color-background: #081b2b;
+  --color-white: #3daa55;
   --color-light: #c8d2d3;
-  --color-black: #000000;
-  --color-blue: #12377c;
+  --color-black: #caacac;
+  --color-blue: #6c8ece;
 
   /* GENERAL CONTAINER VARIABLES */
   --container-width-lg: 76%;
@@ -28,21 +29,13 @@
   --transition: all 500ms ease;
 }
 
-.dark {
-  --color-primary: #83aebb;
-  --color-white: #000000;
-  --color-light: #465d64;
-  --color-black: #e2e2e2;
-  --color-blue: #21f0ff;
-}
-
 html {
   scroll-behavior: smooth;
   transition: var(--transition);
 }
 
 body {
-  font-family: "Montserrat", sans-serif;
+  font-family: 'Montserrat', sans-serif;
   line-height: 1.6;
   font-size: 0.9rem;
 }
@@ -57,12 +50,6 @@ body {
 /* GENERAL SECTION STYLES */
 section {
   padding: 10rem 0;
-  background: var(--color-light);
-  transition: var(--transition);
-}
-
-section:nth-child(even) {
-  background: var(--color-white);
 }
 
 section > h2 {
@@ -81,21 +68,7 @@ a {
   color: white;
 }
 
-p,
-small {
-  color: var(--color-black);
-}
-
 /* GENERAL HEADING STYLES */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  line-height: 1.1;
-  color: var(--color-black);
-}
 
 h1 {
   font-size: 3rem;
@@ -103,7 +76,6 @@ h1 {
 
 h2 {
   font-size: 2rem;
-  color: var(--color-blue);
 }
 
 h3 {
@@ -129,6 +101,13 @@ img {
   object-fit: cover;
 }
 
+.service-icon {
+  padding: .3rem;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  transition: var(--transition);
+}
+
 /* GENERAL BUTTON STYLES */
 .btn {
   display: inline-block;
@@ -136,41 +115,27 @@ img {
   display: flex;
   align-items: center;
   gap: 1rem;
-  background: var(--color-light);
-  color: var(--color-black);
   padding: 0.6rem 2.5rem;
-  border: 2px solid transparent;
+  border: 1.5px solid transparent;
   cursor: pointer;
-}
 
-#github-logo {
-  color: var(--color-primary);
-  font-size: 3rem;
-  cursor: pointer;
-}
-
-#github-logo:hover {
-  transform: translateY(-0.2rem);
 }
 
 .btn:hover {
   background-color: transparent;
-  border-color: var(--color-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
   transform: translateY(-0.2rem);
-}
-
-.btn.white {
-  background: var(--color-white);
-}
-
-.btn.white:hover {
-  background: transparent;
-  border-color: var(--color-white);
 }
 
 .btn.primary {
   background: var(--color-primary);
-  color: white;
+  color: var(--color-background);
+}
+
+.btn.light {
+  border-color: var(--color-light);
+  border: 1.5px solid;
 }
 
 .btn.primary:hover {
