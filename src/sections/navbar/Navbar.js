@@ -1,6 +1,6 @@
 import React from "react";
-import Logo from "../../assets/logo.png";
-import data from "./data";
+import Logo from "../../assets/logo1.png";
+import data, {icondata} from "./data";
 import "./navbar.css";
 
 function Navbar() {
@@ -12,6 +12,14 @@ function Navbar() {
         </a>
         <ul className="nav-menu">
           {data.map((item) => (
+            <li key={item.id}>
+              <a href={item.link}>{item.title}</a>
+            </li>
+          ))}
+        </ul>
+
+        <ul className="nav-menu-icon">
+          {icondata.map((item) => (
             <li key={item.id}>
               <a href={item.link}>{item.title}</a>
             </li>

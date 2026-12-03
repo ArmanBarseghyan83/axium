@@ -14,7 +14,7 @@ nav {
 
 .container.nav-container {
   width: 100%;
-  padding-right: 3rem;
+  padding-right: 4rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -39,10 +39,36 @@ nav {
   color: var(--color-primary);
 }
 
+.nav-menu-icon {
+  display: none;
+}
+
+
 @media screen and (max-width: 1024px) {
   .nav-menu {
     display: none;
   }
+
+  .nav-menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.nav-menu-icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    transition: all 0.3s ease;
+}
+
+.nav-menu-icon a:hover {
+    color: var(--color-primary);
+    transform: translateY(-3px);
+}
 }
 
 @media screen and (max-width: 600px) {
@@ -50,4 +76,8 @@ nav {
   .container.nav-container {
     padding-right: 2rem;
   }
+
+  .nav-menu-icon {
+    gap: 1.5rem;
+}
 }

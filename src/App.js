@@ -5,8 +5,7 @@ import About from "./sections/about/About";
 import Skills from "./sections/skills/Skills";
 import Contact from "./sections/contacts/Contact";
 import Portfolio from "./sections/portfolio/Portfolio";
-import FloatingNav from "./sections/floating-nav/FloatingNav";
-import { useRef, useState, useEffect, useCallback } from "react";
+import { useRef } from "react";
 
 // Installed pacages
 // npm install react-icons --save
@@ -16,28 +15,7 @@ import { useRef, useState, useEffect, useCallback } from "react";
 
 const App = () => {
   const mainRef = useRef();
-  const [showFloatingNav, setShowFloatingNav] = useState(true);
-  const [siteYPostion, setSiteYPosition] = useState(0);
 
-  // Show floating nav only if the page scrolled at least 20px
-  const floatingNavToggleHandler = useCallback(() => {
-    // check if we scrolled up or down at least 20px
-    if (
-      siteYPostion < mainRef?.current?.getBoundingClientRect().y - 20 ||
-      siteYPostion > mainRef?.current?.getBoundingClientRect().y + 20
-    ) {
-      setShowFloatingNav(true);
-    } else {
-      setShowFloatingNav(false);
-    }
-
-    setSiteYPosition(mainRef?.current?.getBoundingClientRect().y);
-  }, [siteYPostion]);
-
-  useEffect(() => {
-    const checkYPosition = setInterval(floatingNavToggleHandler, 2000);
-    return () => clearInterval(checkYPosition);
-  }, [floatingNavToggleHandler]);
 
   return (
     <main ref={mainRef} >
@@ -47,7 +25,6 @@ const App = () => {
       <Skills />
       <Portfolio />
       <Contact />
-      {showFloatingNav && <FloatingNav />}
     </main>
   );
 };

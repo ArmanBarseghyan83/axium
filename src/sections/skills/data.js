@@ -5,7 +5,6 @@ import {
   SiFlask,
   SiPython,
   SiDjango,
-  SiCss3,
   SiPostgresql,
 } from 'react-icons/si';
 import { RiReactjsLine } from 'react-icons/ri';
@@ -96,7 +95,7 @@ const data = [
   },
   {
     id: 8,
-    icon: <SiCss3 />,
+    icon: 'yyy',
     title: 'CSS',
     desc: (
       <p>
