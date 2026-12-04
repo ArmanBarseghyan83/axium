@@ -3,9 +3,17 @@
 
 header {
   margin-top: 4rem;
-  min-height: calc(100vh - 4rem);
+  min-height: calc(100svh - 4rem);
+  height: auto;
+  position: relative;
+  box-sizing: border-box;
+
   display: grid;
-  place-items: center;
+  place-items: start center;
+
+  padding-top: 2rem;
+  padding-bottom: 7rem;
+
   color: white;
 
   background-image:
@@ -16,7 +24,7 @@ header {
       rgba(8, 27, 43, 0.25) 65%,
       rgba(8, 27, 43, 0.05) 100%
     ),
-    url('../../assets/image0\ \(2\).png');
+    url('../../assets/image0 (2).png');
 
   background-size: cover;
   background-position: center;
@@ -26,16 +34,16 @@ header {
 }
 
 .header-container {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
 
-  width: 100%;
-  padding-left: 1rem;
+    width: 100%;
+    padding-left: 1rem;
 
-  position: relative;
-  top: -4rem;
+    position: relative;
+    padding-top: 1rem;
 }
 
 .header-content {
