@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/axium/static/css/main.f3c16c5f.css",
-    "main.js": "/axium/static/js/main.1cf9c988.js",
+    "main.js": "/axium/static/js/main.cb1a5ce3.js",
     "static/media/image0 (2).png": "/axium/static/media/image0 (2).e2916f90023df00af992.png",
     "static/media/programmer-1.png": "/axium/static/media/programmer-1.40e21b0fc6ddc9ec168a.png",
     "static/media/email.jpg": "/axium/static/media/email.169d51f766043f70f3ff.jpg",
-    "static/media/logo1.png": "/axium/static/media/logo1.444cd68195c2263d537c.png",
+    "static/media/logo4.PNG": "/axium/static/media/logo4.98c091595970f4ee8fc5.PNG",
     "static/media/Arman_Resume.pdf": "/axium/static/media/Arman_Resume.1eebf05da8eea1fde6dd.pdf",
     "static/media/meetups.png": "/axium/static/media/meetups.1f457f0368933e1c4be1.png",
     "static/media/eventageous.png": "/axium/static/media/eventageous.81aff46b4a5a66c50335.png",
@@ -17,10 +17,10 @@
     "static/media/food-order.jpg": "/axium/static/media/food-order.899da9f17a1fc9ec214a.jpg",
     "index.html": "/axium/index.html",
     "main.f3c16c5f.css.map": "/axium/static/css/main.f3c16c5f.css.map",
-    "main.1cf9c988.js.map": "/axium/static/js/main.1cf9c988.js.map"
+    "main.cb1a5ce3.js.map": "/axium/static/js/main.cb1a5ce3.js.map"
   },
   "entrypoints": [
     "static/css/main.f3c16c5f.css",
-    "static/js/main.1cf9c988.js"
+    "static/js/main.cb1a5ce3.js"
   ]
 }
