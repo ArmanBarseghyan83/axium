@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Diphylleia&family=Montserrat:wght@100;200;300;400;500;600;700&family=Rajdhani:wght@300&family=Ysabeau+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Diphylleia&family=Montserrat:wght@100;200;300;400;500;600;700;800&family=Rajdhani:wght@300&family=Ysabeau+SC&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
 
 header {
@@ -71,6 +71,7 @@ header {
   font-weight: 600;
   margin: 0.15rem 0 0.25rem 0;
   line-height: 1.15;
+  letter-spacing: .1rem;
   color: var(--color-primary);
 }
 
@@ -87,7 +88,7 @@ header {
   font-family: 'Montserrat', sans-serif;
   font-size: 0.85rem;
   font-weight: 600;
-  letter-spacing: 0.22em;
+  letter-spacing: 0.25em;
   text-transform: uppercase;
   margin: 0 0 0.25rem 0;
 }

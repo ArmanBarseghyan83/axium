@@ -1,5 +1,5 @@
 import React from "react";
-import Logo from "../../assets/logo4.PNG";
+import Logo from "../../assets/logo6.PNG";
 import data, {icondata} from "./data";
 import "./navbar.css";
 

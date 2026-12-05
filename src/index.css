@@ -9,7 +9,7 @@
 }
 
 :root {
-  --color-primary: #F59A19;
+  --color-primary: #EFB638;
   --color-background: #081b2b;
   --color-white: #3daa55;
   --color-light: #c8d2d3;
@@ -115,10 +115,10 @@ img {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 0.6rem 2.5rem;
+  padding: 0.6rem 2rem;
   border: 1.5px solid transparent;
   cursor: pointer;
-
+  font-weight: 600;
 }
 
 .btn:hover {
