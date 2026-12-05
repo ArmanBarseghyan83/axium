@@ -1,6 +1,6 @@
 nav {
   width: 100vw;
-  height: 5rem;
+  height: 4rem;
   display: grid;
   place-items: center;
   background-color: var(--color-background);
@@ -60,7 +60,7 @@ nav {
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #FFFFFF;
+    color: var(--color-light-text);
     font-size: 1.6rem;
     transition: all 0.3s ease;
 }

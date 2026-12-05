@@ -10,11 +10,9 @@
 
 :root {
   --color-primary: #EFB638;
-  --color-background: #081b2b;
+  --color-background:#0C1424;
   --color-white: #3daa55;
-  --color-light: #c8d2d3;
-  --color-black: #caacac;
-  --color-blue: #6c8ece;
+  --color-light-text: #F5F5F5;
 
   /* GENERAL CONTAINER VARIABLES */
   --container-width-lg: 76%;
@@ -119,6 +117,7 @@ img {
   border: 1.5px solid transparent;
   cursor: pointer;
   font-weight: 600;
+  color: var(--color-light-text);
 }
 
 .btn:hover {
@@ -134,7 +133,6 @@ img {
 }
 
 .btn.light {
-  border-color: var(--color-light);
   border: 1.5px solid;
 }
 
