@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/axium/static/css/main.a197d73d.css",
+    "main.css": "/axium/static/css/main.4f7c3d1e.css",
     "main.js": "/axium/static/js/main.f997d62f.js",
     "static/media/image0 (2).png": "/axium/static/media/image0 (2).e2916f90023df00af992.png",
     "static/media/programmer-1.png": "/axium/static/media/programmer-1.40e21b0fc6ddc9ec168a.png",
@@ -16,11 +16,11 @@
     "static/media/events.jpg": "/axium/static/media/events.1d6bfde3a6a403c75e5b.jpg",
     "static/media/food-order.jpg": "/axium/static/media/food-order.899da9f17a1fc9ec214a.jpg",
     "index.html": "/axium/index.html",
-    "main.a197d73d.css.map": "/axium/static/css/main.a197d73d.css.map",
+    "main.4f7c3d1e.css.map": "/axium/static/css/main.4f7c3d1e.css.map",
     "main.f997d62f.js.map": "/axium/static/js/main.f997d62f.js.map"
   },
   "entrypoints": [
-    "static/css/main.a197d73d.css",
+    "static/css/main.4f7c3d1e.css",
     "static/js/main.f997d62f.js"
   ]
 }
