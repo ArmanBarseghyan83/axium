@@ -9,7 +9,7 @@
 }
 
 :root {
-  --color-primary: #ECC488;
+  --color-primary: #d6af73;
   --color-background:#0C1424;
   --color-white: #3daa55;
   --color-light-text: #F5F5F5;
@@ -124,7 +124,7 @@ img {
   background-color: transparent;
   border-color: var(--color-primary);
   color: var(--color-primary);
-  transform: translateY(-0.2rem);
+  transform: translateY(-0.15rem);
 }
 
 .btn.primary {
