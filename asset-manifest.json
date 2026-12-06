@@ -1,12 +1,12 @@
 {
   "files": {
-    "main.css": "/axium/static/css/main.4f7c3d1e.css",
-    "main.js": "/axium/static/js/main.f997d62f.js",
+    "main.css": "/axium/static/css/main.1e955610.css",
+    "main.js": "/axium/static/js/main.81594957.js",
     "static/media/image0 (2).png": "/axium/static/media/image0 (2).e2916f90023df00af992.png",
     "static/media/programmer-1.png": "/axium/static/media/programmer-1.40e21b0fc6ddc9ec168a.png",
     "static/media/email.jpg": "/axium/static/media/email.169d51f766043f70f3ff.jpg",
-    "static/media/logo.PNG": "/axium/static/media/logo.378a49bd12322dc560f1.PNG",
     "static/media/Arman_Resume.pdf": "/axium/static/media/Arman_Resume.1eebf05da8eea1fde6dd.pdf",
+    "static/media/logo2.PNG": "/axium/static/media/logo2.57a21fa9e1e046759940.PNG",
     "static/media/meetups.png": "/axium/static/media/meetups.1f457f0368933e1c4be1.png",
     "static/media/eventageous.png": "/axium/static/media/eventageous.81aff46b4a5a66c50335.png",
     "static/media/e-commerce.jpg": "/axium/static/media/e-commerce.3173a241f72e8fe02764.jpg",
@@ -16,11 +16,11 @@
     "static/media/events.jpg": "/axium/static/media/events.1d6bfde3a6a403c75e5b.jpg",
     "static/media/food-order.jpg": "/axium/static/media/food-order.899da9f17a1fc9ec214a.jpg",
     "index.html": "/axium/index.html",
-    "main.4f7c3d1e.css.map": "/axium/static/css/main.4f7c3d1e.css.map",
-    "main.f997d62f.js.map": "/axium/static/js/main.f997d62f.js.map"
+    "main.1e955610.css.map": "/axium/static/css/main.1e955610.css.map",
+    "main.81594957.js.map": "/axium/static/js/main.81594957.js.map"
   },
   "entrypoints": [
-    "static/css/main.4f7c3d1e.css",
-    "static/js/main.f997d62f.js"
+    "static/css/main.1e955610.css",
+    "static/js/main.81594957.js"
   ]
 }
