@@ -9,7 +9,7 @@
 }
 
 :root {
-  --color-primary: #EFB638;
+  --color-primary: #ECC488;
   --color-background:#0C1424;
   --color-white: #3daa55;
   --color-light-text: #F5F5F5;
@@ -73,7 +73,7 @@ h1 {
 }
 
 h2 {
-  font-size: 2rem;
+  font-size: 1.8rem;
 }
 
 h3 {

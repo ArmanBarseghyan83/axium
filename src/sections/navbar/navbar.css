@@ -21,7 +21,8 @@ nav {
 }
 
 .nav-logo {
-  width: 10rem;
+  width: 9rem;
+  margin-left: .8rem;
 }
 
 .nav-menu {
