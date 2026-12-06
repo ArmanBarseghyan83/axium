@@ -23,6 +23,7 @@ nav {
 .nav-logo {
   width: 11rem;
   margin-left: .8rem;
+  filter: brightness(1.1);
 }
 
 .nav-menu {
