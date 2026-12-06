@@ -23,7 +23,6 @@ nav {
 .nav-logo {
   width: 11rem;
   margin-left: .8rem;
-  filter: brightness(1.15);
 }
 
 .nav-menu {
@@ -76,10 +75,10 @@ nav {
 @media screen and (max-width: 600px) {
 
   .container.nav-container {
-    padding-right: 1.4rem;
+    padding-right: 1.3rem;
   }
 
   .nav-menu-icon {
-    gap: 1.3rem;
+    gap: 1.2rem;
 }
 }
