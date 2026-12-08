@@ -37,7 +37,7 @@
 
 .about-hero {
     width: 100%;
-    min-height: 28rem;
+    min-height: 35rem;
     display: flex;
     align-items: center;
 
@@ -319,7 +319,7 @@
 @media screen and (max-width: 1024px) {
 
     .about-hero {
-        min-height: 15rem;
+        min-height: 22rem;
         padding: 2rem 5%;
     }
 
@@ -379,7 +379,6 @@
     /* HERO */
 
     .about-hero {
-        min-height: 16rem;
         padding: 2rem 6%;
         background-position: 65% center;
     }
