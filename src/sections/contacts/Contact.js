@@ -1,35 +1,353 @@
+
 import React from 'react';
-import contacts from './data';
+
+import {
+  FiMail,
+  FiMapPin,
+  FiMap,
+  FiArrowRight,
+  FiHome,
+  FiTool,
+  FiLayers,
+} from 'react-icons/fi';
+
+import { FaHardHat } from 'react-icons/fa';
+
 import './contact.css';
-import { FaPhoneAlt } from 'react-icons/fa';
 
 const Contact = () => {
   const currentYear = new Date().getFullYear();
+
   return (
     <section id="contact">
-      <h2>Contact Me</h2>
-      <p>Shoot me a message via any of the links below!</p>
-      <div className="tel">
-        <div>
-          <FaPhoneAlt />
+
+      {/* HERO AND CONTACT INFORMATION */}
+
+      <div className="contact-main">
+
+        <div className="contact-hero">
+
+          <div className="contact-label">
+            CONTACT AXIUM
+          </div>
+
+          <h2>
+            Let's Build
+            <span>Your Project</span>
+          </h2>
+
+          <p>
+            Have a project in mind? Reach out for a
+            consultation and a detailed quote. We work
+            with homeowners, property owners, and
+            businesses throughout Los Angeles.
+          </p>
+
         </div>
-        <a href="tel:+18182387558"> (818) 238-7558</a>
+
+        <div className="contact-container">
+
+          {/* LEFT SIDE - CONTACT INFORMATION */}
+
+          <div className="contact-info">
+
+            <div className="contact-info-item">
+
+              <div className="contact-info-icon">
+                <FiMail />
+              </div>
+
+              <div>
+                <h3>Email Us</h3>
+
+                <a href="mailto:axiumgc@gmail.com">
+                  axiumgc@gmail.com
+                </a>
+              </div>
+
+            </div>
+
+            <div className="contact-info-item">
+
+              <div className="contact-info-icon">
+                <FiMapPin />
+              </div>
+
+              <div>
+                <h3>Based In</h3>
+                <p>Los Angeles, California</p>
+              </div>
+
+            </div>
+
+            <div className="contact-info-item">
+
+              <div className="contact-info-icon">
+                <FiMap />
+              </div>
+
+              <div>
+                <h3>Service Area</h3>
+
+                <p>
+                  Van Nuys, Sherman Oaks, Studio City,
+                  Burbank, and surrounding areas.
+                </p>
+              </div>
+
+            </div>
+
+            {/* SERVICE AREA MAP */}
+
+            <div className="contact-map">
+
+              <iframe
+                title="AXIUM Los Angeles Service Area"
+                src="https://maps.google.com/maps?q=San%20Fernando%20Valley%2C%20Los%20Angeles%2C%20California&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                allowFullScreen
+              />
+
+            </div>
+
+            <p className="contact-map-caption">
+              Serving Los Angeles and surrounding communities.
+            </p>
+
+          </div>
+
+          {/* RIGHT SIDE - CONTACT FORM */}
+
+          <div className="contact-form-card">
+
+            <h3>Send Us a Message</h3>
+
+            <p className="contact-form-description">
+              Tell us about your project and we'll
+              be in touch.
+            </p>
+
+            <form
+              className="axium-contact-form"
+              action="https://formsubmit.co/axiumgc@gmail.com"
+              method="POST"
+            >
+
+              {/* FORM SETTINGS */}
+
+              <input
+                type="hidden"
+                name="_subject"
+                value="New AXIUM Website Quote Request"
+              />
+
+              <input
+                type="hidden"
+                name="_template"
+                value="table"
+              />
+
+              {/* CUSTOMER NAME */}
+
+              <div className="contact-field">
+
+                <label htmlFor="contact-name">
+                  Full Name *
+                </label>
+
+                <input
+                  id="contact-name"
+                  type="text"
+                  name="name"
+                  placeholder="Your full name"
+                  autoComplete="name"
+                  required
+                />
+
+              </div>
+
+              {/* PHONE NUMBER */}
+
+              <div className="contact-field">
+
+                <label htmlFor="contact-phone">
+                  Phone Number *
+                </label>
+
+                <input
+                  id="contact-phone"
+                  type="tel"
+                  name="phone"
+                  placeholder="(818) 000-0000"
+                  autoComplete="tel"
+                  required
+                />
+
+              </div>
+
+              {/* EMAIL ADDRESS */}
+
+              <div className="contact-field">
+
+                <label htmlFor="contact-email">
+                  Email Address *
+                </label>
+
+                <input
+                  id="contact-email"
+                  type="email"
+                  name="email"
+                  placeholder="Your email address"
+                  autoComplete="email"
+                  required
+                />
+
+              </div>
+
+              {/* PROJECT TYPE */}
+
+              <div className="contact-field">
+
+                <label htmlFor="contact-project">
+                  Project Type *
+                </label>
+
+                <select
+                  id="contact-project"
+                  name="Project Type"
+                  defaultValue=""
+                  required
+                >
+
+                  <option value="" disabled>
+                    Select project type
+                  </option>
+
+                  <option value="New Construction">
+                    New Construction
+                  </option>
+
+                  <option value="Home Addition">
+                    Home Addition
+                  </option>
+
+                  <option value="ADU or JADU">
+                    ADU / JADU Construction
+                  </option>
+
+                  <option value="Home Remodeling">
+                    Home Remodeling
+                  </option>
+
+                  <option value="Kitchen Remodeling">
+                    Kitchen Remodeling
+                  </option>
+
+                  <option value="Bathroom Remodeling">
+                    Bathroom Remodeling
+                  </option>
+
+                  <option value="Commercial Construction">
+                    Commercial Construction
+                  </option>
+
+                  <option value="Other">
+                    Other
+                  </option>
+
+                </select>
+
+              </div>
+
+              {/* PROJECT DETAILS */}
+
+              <div className="contact-field contact-field-full">
+
+                <label htmlFor="contact-message">
+                  Project Details *
+                </label>
+
+                <textarea
+                  id="contact-message"
+                  name="Project Details"
+                  placeholder="Tell us about your project, location, timeline, and what you are looking to build..."
+                  rows="5"
+                  maxLength="5000"
+                  required
+                />
+
+              </div>
+
+              {/* SUBMIT BUTTON */}
+
+              <div className="contact-field-full">
+
+                <button
+                  type="submit"
+                  className="contact-submit"
+                >
+                  Request a Quote
+                  <FiArrowRight />
+                </button>
+
+                <p className="contact-form-note">
+                  Your information will be used to respond
+                  to your inquiry and is submitted through
+                  FormSubmit.
+                </p>
+
+              </div>
+
+            </form>
+
+          </div>
+
+        </div>
+
       </div>
-      <div className="container contact-container">
-        {contacts.map((contact) => (
-          <a
-            key={contact.id}
-            href={contact.link}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            {contact.icon}
-          </a>
-        ))}
+
+      {/* BOTTOM CONSTRUCTION FEATURES */}
+
+      <div className="contact-features">
+
+        <div className="contact-feature">
+          <FaHardHat />
+          <span>Quality Craftsmanship</span>
+        </div>
+
+        <div className="contact-feature">
+          <FiTool />
+          <span>Residential & Commercial</span>
+        </div>
+
+        <div className="contact-feature">
+          <FiLayers />
+          <span>Remodeling & Additions</span>
+        </div>
+
+        <div className="contact-feature">
+          <FiHome />
+          <span>Custom Construction</span>
+        </div>
+
       </div>
-      <div className="footer-copyright">
-        <p>ARMAN BARSEGHYAN &copy; {currentYear}</p>
-      </div>
+
+      {/* WEBSITE FOOTER */}
+
+      <footer className="contact-footer">
+
+        <p>
+          © {currentYear} AXIUM General Contracting.
+          All rights reserved.
+        </p>
+
+        <a href="#">
+          Back to Top ↑
+        </a>
+
+      </footer>
+
     </section>
   );
 };
