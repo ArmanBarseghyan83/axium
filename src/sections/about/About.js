@@ -1,58 +1,140 @@
-import React from 'react';
-import AboutImage from '../../assets/programmer-1.png';
-import Resume from '../../assets/Arman_Resume.pdf';
-import { HiDownload } from 'react-icons/hi';
-import data from './data';
-import Card from '../../components/Card';
+
 import './about.css';
 
+import framing from '../../assets/framing.png';
+import foundation from '../../assets/foundation.png';
+import concrete from '../../assets/concrete.png';
+
 const About = () => {
-  return (
-    <section id="about">
-      <div className="container about-container">
-        <div className="about-left" data-aos="fade-in">
-          <div className="about-portrait">
-            <img src={AboutImage} alt="About Img" />
-          </div>
-          <a href={Resume} download className="btn primary">
-            Resume <HiDownload />
-          </a>
-        </div>
-        <div className="about-right" data-aos="fade-up">
-          <h2>About Me</h2>
-          <div className="about-cards">
-            {data.map((item) => (
-              <Card key={item.id} className="about-card">
-                <span className="about-card-icon">{item.icon}</span>
-                <h5>{item.title}</h5>
-                <small>{item.desc}</small>
-              </Card>
-            ))}
-          </div>
-          <p>
-            Hello, I am a web developer with a Bachelor Degree in Engineering. I
-            have successfully completed online learning courses and obtained a
-            professional certificate in Computer Science for Web Programming
-            from Harvard University, and Full Stack Web Development certificate
-            from University of California Los Angeles I work with HTML, CSS,
-            Bootstrap, JavaScript, React, Next.js, MySQL, Sequelize, Node.js,
-            Express.js, GraphQL, MERN, Python, Django, Flask & SQL.
-          </p>
-          <p>
-            Facing challenges and trying to solve them while learning new skills
-            is my passion. After learning these languages, I have implemented
-            them into many of my projects, some of which can be found below.
-            Currently excited to explore career opportunities within web
-            development and expand my web development knowledge. Feel free to
-            review my projects.
-          </p>
-          <a href={Resume} download className="btn primary">
-            Resume <HiDownload />
-          </a>
-        </div>
-      </div>
-    </section>
-  );
+    return (
+        <section id="about">
+
+            {/* HERO */}
+            <div className="about-hero">
+                <div className="about-hero-content">
+                    <div className="about-label">
+                        ABOUT AXIUM
+                    </div>
+
+                    <h1>Who <span>We Are</span></h1>
+
+                    <p>
+                        A Los Angeles-based general contracting company
+                        built on quality, integrity, and lasting results.
+                    </p>
+                </div>
+            </div>
+
+            {/* OUR STORY */}
+            <div className="about-story">
+
+                <div className="about-story-text">
+                    <div className="about-label">
+                        OUR STORY
+                    </div>
+
+                    <h2>Building More Than Structures</h2>
+
+                    <p>
+                        AXIUM General Contracting was founded with a
+                        simple goal: to deliver high-quality construction
+                        services with professionalism, transparency,
+                        and a commitment to our clients. Our focus is on
+                        residential and commercial construction
+                        throughout Los Angeles, with an emphasis on
+                        craftsmanship, safety, and long-term value.
+                    </p>
+                </div>
+
+                <div className="about-features">
+
+                    <div className="about-feature">
+                        <span className="about-feature-icon">✓</span>
+                        <div>
+                            <h3>Professional Construction</h3>
+                            <p>Committed to high standards</p>
+                        </div>
+                    </div>
+
+                    <div className="about-feature">
+                        <span className="about-feature-icon">✓</span>
+                        <div>
+                            <h3>Client-Focused</h3>
+                            <p>Clear communication and reliable service</p>
+                        </div>
+                    </div>
+
+                    <div className="about-feature">
+                        <span className="about-feature-icon">✓</span>
+                        <div>
+                            <h3>Quality-Driven</h3>
+                            <p>Built to code, built to last</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            {/* CONSTRUCTION GALLERY */}
+            <div className="about-gallery">
+
+                <div className="about-gallery-card">
+                    <img src={framing} alt="Wood framing" />
+                    <div className="about-gallery-caption">
+                        FRAMING
+                    </div>
+                </div>
+
+                <div className="about-gallery-card">
+                    <img src={foundation} alt="Rebar and foundation" />
+                    <div className="about-gallery-caption">
+                        REBAR &amp; FOUNDATION
+                    </div>
+                </div>
+
+                <div className="about-gallery-card">
+                    <img src={concrete} alt="Concrete work" />
+                    <div className="about-gallery-caption">
+                        CONCRETE WORK
+                    </div>
+                </div>
+
+            </div>
+
+            {/* OUR TEAM AND VALUES */}
+            <div className="about-team">
+
+                <div className="about-team-text">
+                    <div className="about-label">
+                        OUR TEAM
+                    </div>
+
+                    <h2>Experienced. Reliable. Hands-On.</h2>
+
+                    <p>
+                        Our approach combines hands-on construction,
+                        attention to detail, and a commitment to
+                        delivering projects that meet high standards.
+                    </p>
+                </div>
+
+                <div className="about-values">
+                    <div className="about-label">
+                        OUR VALUES
+                    </div>
+
+                    <ul>
+                        <li>Integrity in every project</li>
+                        <li>Quality workmanship</li>
+                        <li>Strong client relationships</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+    );
 };
 
 export default About;
+

@@ -2,9 +2,9 @@ import React from "react";
 import Navbar from "./sections/navbar/Navbar";
 import Header from "./sections/header/Header";
 import About from "./sections/about/About";
-import Skills from "./sections/skills/Skills";
+import Services from "./sections/services/Services";
 import Contact from "./sections/contacts/Contact";
-import Portfolio from "./sections/portfolio/Portfolio";
+import Portfolio from "./sections/projects/Portfolio";
 import { useRef } from "react";
 
 // Installed pacages
@@ -22,7 +22,7 @@ const App = () => {
       <Navbar />
       <Header />
       <About />
-      <Skills />
+      <Services />
       <Portfolio />
       <Contact />
     </main>
