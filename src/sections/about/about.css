@@ -1,6 +1,5 @@
 
 #about {
-    --about-gold: #c9a66b;
     --about-navy: #0c1927;
 
     width: 100%;
@@ -20,7 +19,7 @@
     display: flex;
     align-items: center;
     gap: 1rem;
-    color: var(--about-gold);
+    color: var(--color-primary);
     font-size: 1rem;
     font-weight: 600;
     letter-spacing: 0.16rem;
@@ -31,25 +30,34 @@
     content: "";
     width: 3.5rem;
     height: 2px;
-    background: var(--about-gold);
+    background: var(--color-primary);
 }
 
 /* HERO */
 
 .about-hero {
     width: 100%;
-    min-height: 25rem;
+    min-height: 28rem;
     display: flex;
     align-items: center;
 
     background-image:
-        linear-gradient(
-            90deg,
-            rgba(8, 18, 30, 0.8),
-            rgba(8, 18, 30, 0.2) 55%,
-            transparent
-        ),
-        url('../../assets/about-hero.png');
+    linear-gradient(
+    to bottom,
+    #0c1424 0%,
+    rgba(12, 20, 36, 0.75) 3%,
+    rgba(12, 20, 36, 0.25) 8%,
+    transparent 15%
+),
+    linear-gradient(
+        90deg,
+        #0c1424 0%,
+        #0c1424 20%,
+        rgba(12, 20, 36, 0.75) 35%,
+        rgba(12, 20, 36, 0.25) 65%,
+        rgba(12, 20, 36, 0.05) 100%
+    ),
+    url('../../assets/about-hero.png');
 
     background-size: cover;
     background-position: center;
@@ -74,7 +82,7 @@
 }
 
 .about-hero h1 span {
-    color: var(--about-gold);
+    color: var(--color-primary);
 }
 
 .about-hero p {
@@ -131,7 +139,7 @@
 }
 
 .about-feature-icon {
-    color: var(--about-gold);
+    color: var(--color-primary);
     font-size: 2.6rem;
     line-height: 1;
     flex-shrink: 0;
@@ -200,7 +208,7 @@
     content: "";
     width: 2px;
     height: 1.5rem;
-    background: var(--about-gold);
+    background: var(--color-primary);
 }
 
 /* OUR TEAM AND VALUES */
@@ -269,9 +277,41 @@
 
 .about-values li::before {
     content: "✓";
-    color: var(--about-gold);
+    color: var(--color-primary);
     font-size: 1.4rem;
     font-weight: bold;
+}
+
+.about-hero {
+    position: relative;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+#about {
+    margin-top: 0;
+    padding-top: 0;
+    border: none;
+    background-color: #0c1424;
+}
+
+.about-hero {
+    position: relative;
+    border: none;
+}
+
+.about-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    pointer-events: none;
+    z-index: 1;
 }
 
 /* TABLET RESPONSIVENESS */

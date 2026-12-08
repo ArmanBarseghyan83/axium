@@ -17,14 +17,20 @@ header {
   color: var(--color-light-text);
 
   background-image:
-    linear-gradient(
-    90deg,
-    #0C1424 0%,
-    #0C1424 20%,
-    rgba(12, 20, 36, 0.75) 35%,
-    rgba(12, 20, 36, 0.25) 65%,
-    rgba(12, 20, 36, 0.05) 100%
+   linear-gradient(
+    to top,
+    #0c1424 0%,
+    #0c1424 5px,
+    transparent 12%
 ),
+    linear-gradient(
+      90deg,
+      #0c1424 0%,
+      #0c1424 20%,
+      rgba(12, 20, 36, 0.75) 35%,
+      rgba(12, 20, 36, 0.25) 65%,
+      rgba(12, 20, 36, 0.05) 100%
+    ),
     url('../../assets/image0 (2).png');
 
   background-size: cover;
@@ -131,6 +137,21 @@ header {
   width: 1px;
   height: 4rem;
   background: rgba(255, 255, 255, 0.25);
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.header-services {
+  z-index: 2;
 }
 
 @media screen and (max-width: 1025px) {
