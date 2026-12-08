@@ -1,0 +1,325 @@
+#services {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background: #f5f3f0;
+    color: #0c1424;
+    font-family: 'Montserrat', sans-serif;
+    scroll-margin-top: 4rem;
+}
+
+#services * {
+    box-sizing: border-box;
+}
+
+/* ================= HERO ================= */
+
+.services-hero {
+    width: 100%;
+    min-height: 28rem;
+
+    display: flex;
+    align-items: center;
+
+    padding: 3rem 6%;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            #0c1424 0%,
+            rgba(12, 20, 36, 0.95) 20%,
+            rgba(12, 20, 36, 0.75) 35%,
+            rgba(12, 20, 36, 0.25) 65%,
+            rgba(12, 20, 36, 0.05) 100%
+        ),
+        url('../../assets/services-hero.png');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.services-hero-content {
+    max-width: 46rem;
+    color: white;
+}
+
+.services-label {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.18rem;
+
+    margin-bottom: 1rem;
+}
+
+.services-label::after {
+    content: "";
+    width: 4rem;
+    height: 2px;
+    background: var(--color-primary, #e9ad54);
+}
+
+.services-hero h2 {
+    color: white;
+    font-size: clamp(2rem, 3.8vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.05;
+    text-align: left;
+    margin: 0 0 1rem;
+}
+
+.services-hero h2 span {
+    display: block;
+    color: var(--color-primary, #e9ad54);
+}
+
+.services-hero p {
+    max-width: 34rem;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0 0 1.4rem;
+}
+
+.services-quote {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+
+    padding: 0.9rem 1.8rem;
+
+    background: var(--color-primary, #e9ad54);
+    color: #0c1424;
+
+    font-weight: 700;
+    border-radius: 6px;
+    text-decoration: none;
+
+    transition: background 0.3s ease;
+}
+
+.services-quote:hover {
+    background: #f5c477;
+    color: #0c1424;
+}
+
+/* ================= CARDS ================= */
+
+.services-container {
+    width: 93%;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.3rem;
+}
+
+.axium-service-card {
+    display: flex;
+    flex-direction: column;
+
+    background: #faf9f7;
+    border: 1px solid #e8e4df;
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.axium-service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.axium-service-card img {
+    display: block;
+    width: 100%;
+    height: 13rem;
+    object-fit: cover;
+}
+
+.axium-service-details {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 0.9rem 1.4rem 1.4rem;
+}
+
+.axium-service-icon {
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--color-primary, #e9ad54);
+    margin-bottom: 0.65rem;
+}
+
+.axium-service-details h3 {
+    color: #0c1424;
+    font-size: 1.35rem;
+    font-weight: 750;
+    line-height: 1.2;
+    text-align: left;
+    margin: 0 0 0.65rem;
+}
+
+.axium-service-details p {
+    color: #222;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0 0 1rem;
+}
+
+.services-learn-more {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: 0.6rem;
+
+    color: #0c1424;
+    font-size: 0.95rem;
+    font-weight: 700;
+
+    margin-top: auto;
+    text-decoration: none;
+}
+
+.services-learn-more svg {
+    color: var(--color-primary, #e9ad54);
+    transition: transform 0.3s ease;
+}
+
+.services-learn-more:hover svg {
+    transform: translateX(5px);
+}
+
+/* ================= BOTTOM FEATURES ================= */
+
+.services-features {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    margin-top: 2rem;
+    padding: 1.3rem 0;
+
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+}
+
+.services-feature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    padding: 0 0.8rem;
+    border-right: 1px solid #ccc;
+}
+
+.services-feature:last-child {
+    border-right: none;
+}
+
+.services-feature > svg {
+    flex-shrink: 0;
+    font-size: 2.4rem;
+    color: var(--color-primary, #e9ad54);
+}
+
+.services-feature h4 {
+    color: #0c1424;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 0.3rem;
+}
+
+.services-feature p {
+    color: #333;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width: 1024px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .services-features {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .services-feature {
+        justify-content: flex-start;
+    }
+
+    .services-feature:nth-child(2) {
+        border-right: none;
+    }
+
+    .axium-service-card img {
+        height: 15rem;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width: 600px) {
+
+    .services-hero {
+        min-height: 25rem;
+        padding: 2.5rem 6%;
+        background-position: 65% center;
+    }
+
+    .services-hero h2 {
+        font-size: 2rem;
+    }
+
+    .services-hero p {
+        font-size: 0.95rem;
+    }
+
+    .services-label {
+        font-size: 0.8rem;
+    }
+
+    .services-container {
+        width: 90%;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .axium-service-card img {
+        height: 14rem;
+    }
+
+    .services-features {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .services-feature {
+        border-right: none;
+        justify-content: flex-start;
+        padding: 0.5rem 0;
+    }
+}
