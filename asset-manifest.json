@@ -1,12 +1,17 @@
 {
   "files": {
-    "main.css": "/axium/static/css/main.2973c00d.css",
-    "main.js": "/axium/static/js/main.2e96e81b.js",
+    "main.css": "/axium/static/css/main.18cae819.css",
+    "main.js": "/axium/static/js/main.c445a160.js",
     "static/media/foundation.png": "/axium/static/media/foundation.f754bdcc8bff41829fee.png",
     "static/media/concrete.png": "/axium/static/media/concrete.b2cfd07bb16684936650.png",
+    "static/media/service-adu.png": "/axium/static/media/service-adu.9356b7ee87877bfb098d.png",
+    "static/media/service-construction.png": "/axium/static/media/service-construction.5297d4a1b22ed5f80cb4.png",
+    "static/media/service-commercial.png": "/axium/static/media/service-commercial.07327793c5c3a14ca2c0.png",
     "static/media/image0 (2).png": "/axium/static/media/image0 (2).e2916f90023df00af992.png",
     "static/media/framing.png": "/axium/static/media/framing.b92a37fdc7cbad31f40a.png",
+    "static/media/services-hero.png": "/axium/static/media/services-hero.cf21d9eff0b414d82a2e.png",
     "static/media/about-hero.png": "/axium/static/media/about-hero.85bbe6aeb70738c21cfe.png",
+    "static/media/service-remodeling.png": "/axium/static/media/service-remodeling.63283d064af7390a19e1.png",
     "static/media/about-team.png": "/axium/static/media/about-team.0e0c5564843af4773594.png",
     "static/media/email.jpg": "/axium/static/media/email.169d51f766043f70f3ff.jpg",
     "static/media/logo6.PNG": "/axium/static/media/logo6.8e919ecaeb61868fbdd1.PNG",
@@ -19,11 +24,11 @@
     "static/media/events.jpg": "/axium/static/media/events.1d6bfde3a6a403c75e5b.jpg",
     "static/media/food-order.jpg": "/axium/static/media/food-order.899da9f17a1fc9ec214a.jpg",
     "index.html": "/axium/index.html",
-    "main.2973c00d.css.map": "/axium/static/css/main.2973c00d.css.map",
-    "main.2e96e81b.js.map": "/axium/static/js/main.2e96e81b.js.map"
+    "main.18cae819.css.map": "/axium/static/css/main.18cae819.css.map",
+    "main.c445a160.js.map": "/axium/static/js/main.c445a160.js.map"
   },
   "entrypoints": [
-    "static/css/main.2973c00d.css",
-    "static/js/main.2e96e81b.js"
+    "static/css/main.18cae819.css",
+    "static/js/main.c445a160.js"
   ]
 }
