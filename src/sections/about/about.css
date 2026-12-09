@@ -446,9 +446,9 @@
     }
 
     .about-gallery-card {
-        height: auto;
-        aspect-ratio: 2 / 1;
-    }
+    height: auto;
+    aspect-ratio: auto;
+}
 
     .about-gallery-caption {
         font-size: 0.9rem;
@@ -528,6 +528,7 @@
     position: relative;
     height: auto;
     min-width: 0;
+    aspect-ratio: auto;
     overflow: hidden;
     background: #ffffff;
     border-radius: 10px;
@@ -632,3 +633,4 @@
         transform: none;
     }
 }
+
