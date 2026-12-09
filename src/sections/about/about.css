@@ -509,3 +509,126 @@
         font-size: 0.95rem;
     }
 }
+
+/* ==============================
+   NEW CONSTRUCTION GALLERY
+============================== */
+
+#about .about-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.8rem;
+    padding: 2rem 6% 3rem;
+    background: #ffffff;
+}
+
+/* GALLERY CARD */
+
+#about .about-gallery-card {
+    position: relative;
+    height: auto;
+    min-width: 0;
+    overflow: hidden;
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+/* GALLERY IMAGE */
+
+#about .about-gallery-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.4s ease;
+}
+
+/* IMAGE CAPTION */
+
+#about .about-gallery-caption {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    padding: 1.2rem 0.3rem;
+    background: #ffffff;
+
+    color: #0c1424;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    text-transform: none;
+
+    z-index: 1;
+}
+
+/* GOLD ACCENT */
+
+#about .about-gallery-caption::before {
+    content: "";
+    display: block;
+    width: 3px;
+    height: 22px;
+    flex-shrink: 0;
+    background: var(--color-primary, #e9ad54);
+    border-radius: 3px;
+}
+
+/* HOVER EFFECT */
+
+@media (hover: hover) {
+    #about .about-gallery-card:hover img {
+        transform: scale(1.035);
+    }
+
+    #about .about-gallery-card:hover
+    .about-gallery-caption {
+        color: #a8752b;
+    }
+}
+
+/* TABLET */
+
+@media screen and (max-width: 1024px) {
+    #about .about-gallery {
+        gap: 1rem;
+        padding: 1.5rem 5% 2rem;
+    }
+
+    #about .about-gallery-caption {
+        font-size: 0.9rem;
+    }
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+    #about .about-gallery {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        padding: 1.5rem 5% 2.5rem;
+    }
+
+    #about .about-gallery-caption {
+        font-size: 1rem;
+        padding: 1rem 0.3rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #about .about-gallery-card img {
+        transition: none;
+    }
+
+    #about .about-gallery-card:hover img {
+        transform: none;
+    }
+}

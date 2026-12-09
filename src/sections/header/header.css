@@ -1,169 +1,132 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel&family=Diphylleia&family=Montserrat:wght@100;200;300;400;500;600;700;800&family=Rajdhani:wght@300&family=Ysabeau+SC&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap');
+/* =====================================
+   AXIUM HOME PAGE
+===================================== */
 
-header {
-  margin-top: 4rem;
-  min-height: calc(100svh - 4rem);
+#home {
+  --home-gold: var(--color-primary, #e9ad54);
+
+  width: 100%;
+  margin: 4rem 0 0;
+  padding: 0;
   height: auto;
+  min-height: 0;
+
+  display: block;
   position: relative;
+
+  background: #ffffff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#home,
+#home * {
   box-sizing: border-box;
+}
 
-  display: grid;
-  place-items: start center;
+/* =====================================
+   HERO SECTION
+===================================== */
 
-  padding-top: 2rem;
-  padding-bottom: 7rem;
+#home .axium-home-hero {
+  width: 100%;
+  min-height: 580px;
 
-  color: var(--color-light-text);
+  display: flex;
+  align-items: center;
+
+  padding: 5rem 6%;
+
+  background-color: #0c1424;
 
   background-image:
-   linear-gradient(
-    to top,
-    #0c1424 0%,
-    #0c1424 5px,
-    transparent 12%
-),
     linear-gradient(
       90deg,
-      #0c1424 0%,
-      #0c1424 20%,
-      rgba(12, 20, 36, 0.75) 35%,
-      rgba(12, 20, 36, 0.25) 65%,
-      rgba(12, 20, 36, 0.05) 100%
+      rgba(12, 20, 36, 0.96) 0%,
+      rgba(12, 20, 36, 0.84) 25%,
+      rgba(12, 20, 36, 0.45) 55%,
+      rgba(12, 20, 36, 0.08) 100%
     ),
-    url('../../assets/image0 (2).png');
+    url("../../assets/home-hero.png");
 
-  background-size: cover;
   background-position: center;
+  background-size: cover;
   background-repeat: no-repeat;
-
-  transition: var(--transition);
 }
 
-.header-container {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-  gap: 3rem;
-
+#home .axium-home-content {
   width: 100%;
-  padding-left: 1rem;
-
-  position: relative;
-  padding-top: 3rem;
+  max-width: 780px;
+  text-align: left;
+  color: #ffffff;
 }
 
-.header-content {
+/* SMALL HEADING */
+
+#home .home-eyebrow {
   display: flex;
-  flex-direction: column;
-  gap: 0.7rem;
-  margin-bottom: 1.3rem;
-}
+  align-items: center;
+  gap: 1rem;
 
-.header-content p {
-  width: 35rem;
-  font-style: italic;
-  margin: 0.3rem 0 0 0;
-  line-height: 1.5;
-}
-
-.header-content p:last-child {
-  font-size: 18;
-  font-style: normal;
-}
-
-.header-content h2 {
-  font-family: 'Cinzel', serif;
+  font-size: 0.78rem;
   font-weight: 600;
-  margin: 0.15rem 0 0.25rem 0;
-  line-height: 1.15;
-  letter-spacing: 0.07rem;
-  color: var(--color-primary);
+  letter-spacing: 2.5px;
+
+  color: var(--home-gold);
+  margin-bottom: 1.5rem;
 }
 
-.header-content h1 {
-  font-family: 'Montserrat', sans-serif;
-  font-weight: 500;
-  font-size: 5rem;
-  letter-spacing: 0.03em;
-  margin: 0;
-  line-height: 1.05;
+#home .home-eyebrow::after {
+  content: "";
+  width: 55px;
+  height: 2px;
+  flex-shrink: 0;
+  background: var(--home-gold);
 }
 
-.header-content h5 {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  margin: 0 0 0.25rem 0;
+/* MAIN HEADLINE */
+
+#home .axium-home-content h1 {
+  font-family: inherit;
+  font-size: clamp(2.7rem, 4.8vw, 4.8rem);
+  font-weight: 750;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+
+  color: #ffffff;
+  text-align: left;
+  margin: 0 0 1.5rem;
 }
 
-.header-cta {
-  display: flex;
-  align-items: center;
-  gap: 1.2rem;
+#home .axium-home-content h1 span {
+  display: block;
+  color: var(--home-gold);
 }
 
-.header-services {
-  position: absolute;
-  bottom: 0;
-  left: 0;
+/* HERO DESCRIPTION */
 
-  width: 100%;
-  height: 7rem;
+#home .home-description {
+  max-width: 530px;
 
-  display: flex;
-  justify-content: space-evenly;
-  align-items: center;
-}
-
-.header-service {
-  flex: 1;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  gap: 0.7rem;
-
-  font-family: 'Montserrat', sans-serif;
+  color: #e6e8ed;
   font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.8;
+
+  margin: 0;
+  text-align: left;
 }
 
-.service-divider {
-  width: 1px;
-  height: 4rem;
-  background: rgba(255, 255, 255, 0.25);
-}
-
-header::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 60px;
-  pointer-events: none;
-  z-index: 1;
-}
-
-.header-services {
-  z-index: 2;
-}
-
-/* =========================
-   HOME PAGE HERO BUTTONS
-========================= */
+/* =====================================
+   HERO BUTTONS
+===================================== */
 
 #home .axium-home-buttons {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
+
   gap: 1rem;
-  margin-top: 2.5rem;
+  margin-top: 2rem;
 }
 
 #home .home-quote-btn,
@@ -171,25 +134,28 @@ header::after {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.8rem;
 
-  min-height: 50px;
+  gap: 0.8rem;
+  min-height: 52px;
   padding: 0.9rem 1.8rem;
 
   font-size: 1rem;
+  font-weight: 600;
+
   border-radius: 6px;
   text-decoration: none;
 
-  transition: all 0.3s ease;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
 }
 
-/* GOLD BUTTON */
-
 #home .home-quote-btn {
-  background: var(--color-primary, #e9ad54);
+  background: var(--home-gold);
+  border: 1px solid var(--home-gold);
   color: #0c1424;
-  border: 1px solid var(--color-primary, #e9ad54);
-  font-weight: 500;
 }
 
 #home .home-quote-btn:hover {
@@ -197,34 +163,206 @@ header::after {
   transform: translateY(-2px);
 }
 
-#home .home-quote-btn svg {
-  font-size: 1.1rem;
-}
-
-/* OUTLINE BUTTON */
-
 #home .home-projects-btn {
   background: transparent;
   color: #ffffff;
   border: 1px solid #ffffff;
-  font-weight: 600;
 }
 
 #home .home-projects-btn:hover {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: var(--color-primary, #e9ad54);
-  color: var(--color-primary, #e9ad54);
+  background: rgba(233, 173, 84, 0.1);
+  color: var(--home-gold);
+  border-color: var(--home-gold);
   transform: translateY(-2px);
 }
 
-#home .axium-home-buttons a:focus-visible {
-  outline: 2px solid #e9ad54;
+/* =====================================
+   WHITE SERVICES SECTION
+===================================== */
+
+#home .home-services-section {
+  background: #ffffff;
+  padding: 3.5rem 6% 4rem;
+  color: #0c1424;
+}
+
+#home .home-services-heading {
+  text-align: center;
+  margin-bottom: 2.8rem;
+}
+
+#home .home-services-heading > span {
+  display: block;
+  color: #94621e;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 0.7rem;
+}
+
+#home .home-services-heading h2 {
+  color: #0c1424;
+  font-family: inherit;
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 0.8rem;
+}
+
+#home .home-services-heading p {
+  color: #687180;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* SERVICE GRID */
+
+#home .home-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1350px;
+  margin: 0 auto;
+}
+
+#home .home-service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 1rem 1.5rem;
+  text-align: center;
+  text-decoration: none;
+
+  border-right: 1px solid #e2e5e9;
+  transition: background 0.3s ease;
+}
+
+#home .home-service-card:last-child {
+  border-right: none;
+}
+
+#home .home-service-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 65px;
+  height: 65px;
+
+  background: rgba(233, 173, 84, 0.13);
+  color: #b47b28;
+  border-radius: 50%;
+
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+
+  transition: transform 0.3s ease;
+}
+
+#home .home-service-card h3 {
+  font-family: inherit;
+  color: #0c1424;
+
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+}
+
+#home .home-service-card p {
+  color: #687180;
+  font-size: 0.9rem;
+  line-height: 1.6;
+
+  margin: 0 0 1.2rem;
+}
+
+#home .home-service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  color: #94621e;
+  font-size: 0.85rem;
+  font-weight: 600;
+
+  margin-top: auto;
+}
+
+#home .home-service-card:hover {
+  background: #faf7f1;
+}
+
+#home .home-service-card:hover .home-service-icon {
+  transform: translateY(-4px);
+}
+
+#home a:focus-visible {
+  outline: 2px solid #b47b28;
   outline-offset: 4px;
 }
 
-/* MOBILE RESPONSIVENESS */
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 1024px) {
+  #home .axium-home-hero {
+    min-height: 520px;
+    padding: 4rem 6%;
+  }
+
+  #home .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 2rem;
+  }
+
+  #home .home-service-card:nth-child(2) {
+    border-right: none;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
 
 @media screen and (max-width: 600px) {
+  #home .axium-home-hero {
+    min-height: 510px;
+    padding: 3.5rem 6%;
+
+    background-position: 65% center;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        rgba(12, 20, 36, 0.93),
+        rgba(12, 20, 36, 0.60)
+      ),
+      url("../../assets/home-hero.png");
+  }
+
+  #home .home-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 1.4px;
+    gap: 0.5rem;
+  }
+
+  #home .home-eyebrow::after {
+    width: 25px;
+  }
+
+  #home .axium-home-content h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+    letter-spacing: -0.8px;
+  }
+
+  #home .home-description {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
   #home .axium-home-buttons {
     gap: 0.8rem;
     margin-top: 1.8rem;
@@ -232,9 +370,35 @@ header::after {
 
   #home .home-quote-btn,
   #home .home-projects-btn {
-    padding: 0.8rem 1.2rem;
+    min-height: 48px;
+    padding: 0.8rem 1.1rem;
     font-size: 0.9rem;
-    min-height: 46px;
+  }
+
+  #home .home-services-section {
+    padding: 2.8rem 4%;
+  }
+
+  #home .home-services-grid {
+    row-gap: 1.5rem;
+  }
+
+  #home .home-service-card {
+    padding: 1rem 0.8rem;
+  }
+
+  #home .home-service-card h3 {
+    font-size: 1rem;
+  }
+
+  #home .home-service-card p {
+    font-size: 0.85rem;
+  }
+
+  #home .home-service-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 1.5rem;
   }
 }
 
@@ -245,34 +409,10 @@ header::after {
   }
 }
 
-@media screen and (max-width: 1025px) {
-  .header-service {
-    flex: 1;
-    min-width: 0;
-    padding: 0 0.3rem;
-  }
-
-  .header-service span {
-    font-size: 0.75rem;
-    text-align: center;
-    line-height: 1.2;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  .header-services {
-    bottom: 0;
-    height: 5rem;
-  }
-  .header-service span {
-    font-size: 0.65rem;
-  }
-
-  .service-icon {
-    font-size: 1.5rem;
-  }
-
-  .header-content p {
-    width: 25rem;
+@media (prefers-reduced-motion: reduce) {
+  #home *,
+  #home *::before,
+  #home *::after {
+    transition: none;
   }
 }
