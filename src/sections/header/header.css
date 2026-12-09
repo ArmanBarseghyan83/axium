@@ -154,6 +154,97 @@ header::after {
   z-index: 2;
 }
 
+/* =========================
+   HOME PAGE HERO BUTTONS
+========================= */
+
+#home .axium-home-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+#home .home-quote-btn,
+#home .home-projects-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+
+  min-height: 50px;
+  padding: 0.9rem 1.8rem;
+
+  font-size: 1rem;
+  border-radius: 6px;
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+/* GOLD BUTTON */
+
+#home .home-quote-btn {
+  background: var(--color-primary, #e9ad54);
+  color: #0c1424;
+  border: 1px solid var(--color-primary, #e9ad54);
+  font-weight: 500;
+}
+
+#home .home-quote-btn:hover {
+  background: #f5c477;
+  transform: translateY(-2px);
+}
+
+#home .home-quote-btn svg {
+  font-size: 1.1rem;
+}
+
+/* OUTLINE BUTTON */
+
+#home .home-projects-btn {
+  background: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  font-weight: 600;
+}
+
+#home .home-projects-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--color-primary, #e9ad54);
+  color: var(--color-primary, #e9ad54);
+  transform: translateY(-2px);
+}
+
+#home .axium-home-buttons a:focus-visible {
+  outline: 2px solid #e9ad54;
+  outline-offset: 4px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 600px) {
+  #home .axium-home-buttons {
+    gap: 0.8rem;
+    margin-top: 1.8rem;
+  }
+
+  #home .home-quote-btn,
+  #home .home-projects-btn {
+    padding: 0.8rem 1.2rem;
+    font-size: 0.9rem;
+    min-height: 46px;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  #home .home-quote-btn,
+  #home .home-projects-btn {
+    width: 100%;
+  }
+}
+
 @media screen and (max-width: 1025px) {
   .header-service {
     flex: 1;

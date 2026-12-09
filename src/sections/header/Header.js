@@ -1,6 +1,7 @@
 import React from 'react';
 import { useEffect } from 'react';
 import { FaHardHat, FaTools, FaHome, FaBuilding } from 'react-icons/fa';
+import { FiArrowRight } from 'react-icons/fi';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import './header.css';
@@ -12,8 +13,7 @@ const Header = () => {
   }, []);
 
   return (
-    <header id="header">
-      {/* <div className="header-back"></div> */}
+    <header id="home">
       <div className="container header-container" data-aos="fade-in">
         <div className="header-content">
           <h5>LICENSED GENERAL CONTRACTOR</h5>
@@ -25,11 +25,12 @@ const Header = () => {
           </p>
         </div>
 
-        <div className="header-cta">
-          <a href="#contact" className="btn primary">
-            Request a Quote
+        <div className="axium-home-buttons">
+          <a href="#contact" className="home-quote-btn">
+            Request a Quote <FiArrowRight />
           </a>
-          <a href="#projects" className="btn light">
+
+          <a href="#projects" className="home-projects-btn">
             View Projects
           </a>
         </div>
