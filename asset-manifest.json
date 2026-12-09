@@ -1,17 +1,17 @@
 {
   "files": {
-    "main.css": "/axium/static/css/main.e85dfb4c.css",
-    "main.js": "/axium/static/js/main.8c379ec9.js",
+    "main.css": "/axium/static/css/main.c473c7c1.css",
+    "main.js": "/axium/static/js/main.68852d6a.js",
     "static/media/foundation.png": "/axium/static/media/foundation.f754bdcc8bff41829fee.png",
     "static/media/concrete.png": "/axium/static/media/concrete.b2cfd07bb16684936650.png",
     "static/media/project-foundation.png": "/axium/static/media/project-foundation.07811740eea00fb0bff2.png",
     "static/media/service-adu.png": "/axium/static/media/service-adu.9356b7ee87877bfb098d.png",
     "static/media/project-construction.png": "/axium/static/media/project-construction.d66f0457622cdf472e0a.png",
     "static/media/project-adu.png": "/axium/static/media/project-adu.1ba1c66a27784066f5eb.png",
+    "static/media/home-hero.png": "/axium/static/media/home-hero.cd0f57714d756985ff79.png",
     "static/media/service-construction.png": "/axium/static/media/service-construction.5297d4a1b22ed5f80cb4.png",
     "static/media/project-residence.png": "/axium/static/media/project-residence.9586f1007a4207bc543a.png",
     "static/media/service-commercial.png": "/axium/static/media/service-commercial.07327793c5c3a14ca2c0.png",
-    "static/media/image0 (2).png": "/axium/static/media/image0 (2).e2916f90023df00af992.png",
     "static/media/framing.png": "/axium/static/media/framing.b92a37fdc7cbad31f40a.png",
     "static/media/services-hero.png": "/axium/static/media/services-hero.cf21d9eff0b414d82a2e.png",
     "static/media/projects-hero.png": "/axium/static/media/projects-hero.9e62d0cbf5acdbcd5ee1.png",
@@ -23,11 +23,11 @@
     "static/media/about-team.png": "/axium/static/media/about-team.0e0c5564843af4773594.png",
     "static/media/logo6.PNG": "/axium/static/media/logo6.8e919ecaeb61868fbdd1.PNG",
     "index.html": "/axium/index.html",
-    "main.e85dfb4c.css.map": "/axium/static/css/main.e85dfb4c.css.map",
-    "main.8c379ec9.js.map": "/axium/static/js/main.8c379ec9.js.map"
+    "main.c473c7c1.css.map": "/axium/static/css/main.c473c7c1.css.map",
+    "main.68852d6a.js.map": "/axium/static/js/main.68852d6a.js.map"
   },
   "entrypoints": [
-    "static/css/main.e85dfb4c.css",
-    "static/js/main.8c379ec9.js"
+    "static/css/main.c473c7c1.css",
+    "static/js/main.68852d6a.js"
   ]
 }
