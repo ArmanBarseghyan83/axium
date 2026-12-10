@@ -1,122 +1,179 @@
-import React, { useEffect } from "react";
+import React from 'react';
 import {
   FaHardHat,
   FaTools,
   FaHome,
-  FaBuilding,
-} from "react-icons/fa";
-import { FiArrowRight } from "react-icons/fi";
-import AOS from "aos";
-import "aos/dist/aos.css";
-import "./header.css";
+  FaBuilding
+} from 'react-icons/fa';
+
+import {
+  FiArrowRight,
+  FiMapPin,
+  FiCheckCircle
+} from 'react-icons/fi';
+
+import './header.css';
 
 const homeServices = [
   {
     id: 1,
     icon: <FaHardHat />,
-    title: "New Construction",
-    description: "Ground-up construction and custom builds.",
+    title: 'New Construction',
+    description:
+      'Ground-up construction and custom builds with quality at every stage.'
   },
   {
     id: 2,
     icon: <FaTools />,
-    title: "Remodeling",
-    description: "Transforming residential and commercial spaces.",
+    title: 'Remodeling',
+    description:
+      'Transforming existing spaces with modern design and functionality.'
   },
   {
     id: 3,
     icon: <FaHome />,
-    title: "Additions & ADUs",
-    description: "Creating more space and functionality.",
+    title: 'Additions & ADUs',
+    description:
+      'Expanding your property with thoughtfully constructed living spaces.'
   },
   {
     id: 4,
     icon: <FaBuilding />,
-    title: "Commercial",
-    description: "Construction for businesses and property owners.",
-  },
+    title: 'Commercial',
+    description:
+      'Professional construction solutions for businesses and property owners.'
+  }
 ];
 
 const Header = () => {
-  useEffect(() => {
-    AOS.init({ duration: 1000 });
-  }, []);
-
   return (
     <header id="home">
 
       {/* HERO SECTION */}
 
       <div className="axium-home-hero">
-        <div className="axium-home-content">
 
-          <div className="home-eyebrow">
-            LOS ANGELES GENERAL CONTRACTING
-          </div>
+        <div className="home-hero-inner">
 
-          <h1>
-            Built with Precision.
-            <span>Designed to Last.</span>
-          </h1>
+          <div className="home-hero-content">
 
-          <p className="home-description">
-            AXIUM General Contracting provides residential
-            and commercial construction, remodeling,
-            additions, and custom builds throughout
-            Los Angeles.
-          </p>
+            <div className="home-eyebrow">
+              <span />
+              AXIUM GENERAL CONTRACTING
+            </div>
 
-          <div className="axium-home-buttons">
-            <a href="#contact" className="home-quote-btn">
-              Request a Quote <FiArrowRight />
-            </a>
+            <h1>
+              Built With Precision.
+              <br />
+              <span>Designed to Last.</span>
+            </h1>
 
-            <a href="#projects" className="home-projects-btn">
-              View Projects
-            </a>
-          </div>
+            <p className="home-hero-description">
+              From initial concept to final construction,
+              we bring residential and commercial projects
+              to life with craftsmanship, integrity, and
+              attention to detail.
+            </p>
 
-        </div>
-      </div>
+            <div className="axium-home-buttons">
 
-      {/* WHITE SERVICES SECTION */}
+              <a
+                href="#contact"
+                className="home-quote-btn"
+              >
+                Request a Quote
+                <FiArrowRight />
+              </a>
 
-      <div className="home-services-section">
+              <a
+                href="#projects"
+                className="home-projects-btn"
+              >
+                View Projects
+              </a>
 
-        <div className="home-services-heading">
-          <span>EXPERTISE YOU CAN BUILD ON</span>
+            </div>
 
-          <h2>From Vision to Reality</h2>
+            <div className="home-hero-details">
 
-          <p>
-            Comprehensive construction solutions
-            tailored to your project.
-          </p>
-        </div>
-
-        <div className="home-services-grid">
-          {homeServices.map((service) => (
-            <a
-              href="#services"
-              className="home-service-card"
-              key={service.id}
-            >
-              <div className="home-service-icon">
-                {service.icon}
-              </div>
-
-              <h3>{service.title}</h3>
-
-              <p>{service.description}</p>
-
-              <span className="home-service-link">
-                Explore Services <FiArrowRight />
+              <span>
+                <FiCheckCircle />
+                Licensed General Contractor
               </span>
-            </a>
-          ))}
+
+              <span>
+                <FiMapPin />
+                Greater Los Angeles
+              </span>
+
+            </div>
+
+          </div>
+
         </div>
 
       </div>
+
+      {/* SERVICES PREVIEW */}
+
+      <div className="home-services">
+
+        <div className="home-services-inner">
+
+          <div className="home-services-heading">
+
+            <div className="home-services-label">
+              OUR EXPERTISE
+            </div>
+
+            <h2>
+              Your Vision.
+              <span> Our Expertise.</span>
+            </h2>
+
+            <p>
+              Comprehensive construction solutions
+              tailored to your property, your needs,
+              and your vision.
+            </p>
+
+          </div>
+
+          <div className="home-services-grid">
+
+            {homeServices.map((service) => (
+
+              <article
+                className="home-service-card"
+                key={service.id}
+              >
+
+                <div className="home-service-icon">
+                  {service.icon}
+                </div>
+
+                <h3>{service.title}</h3>
+
+                <p>{service.description}</p>
+
+                <a
+                  href="#services"
+                  className="home-service-link"
+                >
+                  Explore Services
+                  <FiArrowRight />
+                </a>
+
+              </article>
+
+            ))}
+
+          </div>
+
+        </div>
+
+      </div>
+
     </header>
   );
 };
