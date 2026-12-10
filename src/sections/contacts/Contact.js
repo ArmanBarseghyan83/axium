@@ -114,8 +114,9 @@ const Contact = () => {
                 <h3>Service Area</h3>
 
                 <p>
-                  Van Nuys, Sherman Oaks, Studio City, Burbank, and surrounding
-                  areas.
+                  Serving Greater Los Angeles, including the San Fernando
+                  Valley, Hollywood, Glendale, Burbank, Pasadena, Santa Monica,
+                  and surrounding communities.
                 </p>
               </div>
             </div>
@@ -124,8 +125,8 @@ const Contact = () => {
 
             <div className="contact-map">
               <iframe
-                title="AXIUM Los Angeles Service Area"
-                src="https://maps.google.com/maps?q=San%20Fernando%20Valley%2C%20Los%20Angeles%2C%20California&t=&z=10&ie=UTF8&iwloc=&output=embed"
+                title="AXIUM Los Angeles County Service Area"
+                src="https://maps.google.com/maps?ll=34.145,-118.385&z=9&output=embed"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
@@ -133,7 +134,7 @@ const Contact = () => {
             </div>
 
             <p className="contact-map-caption">
-              Serving Los Angeles and surrounding communities.
+              Proudly serving Greater Los Angeles and surrounding communities.
             </p>
           </div>
 
