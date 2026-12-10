@@ -5,13 +5,13 @@ import {
   FiMapPin,
   FiMap,
   FiArrowRight,
-  FiHome,
-  FiTool,
-  FiLayers,
+  // FiHome,
+  // FiTool,
+  // FiLayers,
   FiPhone,
 } from 'react-icons/fi';
 
-import { FaHardHat } from 'react-icons/fa';
+// import { FaHardHat } from 'react-icons/fa';
 
 import './contact.css';
 
@@ -299,7 +299,7 @@ const Contact = () => {
 
       {/* BOTTOM CONSTRUCTION FEATURES */}
 
-      <div className="contact-features">
+      {/* <div className="contact-features">
         <div className="contact-feature">
           <FaHardHat />
           <span>Quality Craftsmanship</span>
@@ -319,7 +319,7 @@ const Contact = () => {
           <FiHome />
           <span>Custom Construction</span>
         </div>
-      </div>
+      </div> */}
 
       {/* WEBSITE FOOTER */}
 
