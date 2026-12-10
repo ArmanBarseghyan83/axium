@@ -419,3 +419,152 @@
     transition: none;
   }
 }
+
+/* =========================================
+   HOME — PREMIUM SERVICE CARDS
+========================================= */
+
+#home .home-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+#home .home-service-card,
+#home .home-service-card:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 1.8rem 1.2rem;
+
+    background: #ffffff;
+    border: 1px solid #e4e7eb;
+    border-radius: 12px;
+
+    text-align: center;
+    text-decoration: none;
+
+    box-shadow: 0 4px 16px rgba(12, 20, 36, 0.04);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#home .home-service-icon {
+    width: 60px;
+    height: 60px;
+
+    background: #f7f0e4;
+    color: #b47b28;
+
+    font-size: 1.7rem;
+    margin-bottom: 1.2rem;
+}
+
+#home .home-service-card h3 {
+    color: #0c1424;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.7rem;
+}
+
+#home .home-service-card p {
+    color: #687180;
+    font-size: 0.88rem;
+    line-height: 1.7;
+    margin-bottom: 1.3rem;
+}
+
+#home .home-service-link {
+    color: #94621e;
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* HOVER EFFECT */
+
+@media (hover: hover) and (pointer: fine) {
+
+    #home .home-service-card:hover {
+        transform: translateY(-5px);
+
+        background: #fffdf8;
+        border-color: #cda45e;
+
+        box-shadow: 0 10px 25px rgba(12, 20, 36, 0.08);
+    }
+
+    #home .home-service-card:hover .home-service-icon {
+    transform: translateY(-3px);
+
+    background: #f0e0c4;
+    color: #a67528;
+}
+
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 1024px) {
+
+    #home .home-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1rem;
+    }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+
+    #home .home-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.8rem;
+    }
+
+    #home .home-service-card,
+    #home .home-service-card:last-child {
+        padding: 1.3rem 0.65rem;
+    }
+
+    #home .home-service-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 1.35rem;
+    }
+
+    #home .home-service-card h3 {
+        font-size: 0.95rem;
+    }
+
+    #home .home-service-card p {
+        font-size: 0.8rem;
+    }
+
+    #home .home-service-link {
+        font-size: 0.75rem;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    #home .home-service-card,
+    #home .home-service-icon {
+        transition: none;
+    }
+
+    #home .home-service-card:hover,
+    #home .home-service-card:hover .home-service-icon {
+        transform: none;
+    }
+
+}
