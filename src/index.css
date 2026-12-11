@@ -1,0 +1,240 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #d6af73;
+  --color-background:#0C1424;
+  --color-light-text: #F5F5F5;
+
+  /* Shared surfaces and neutral tones */
+  --color-white: #ffffff;
+  --color-tone-080f1c: #080f1c;
+  --color-tone-0c1927: #0c1927;
+  --color-tone-172335: #172335;
+  --color-tone-20252b: #20252b;
+  --color-tone-222: #222;
+  --color-tone-333: #333;
+  --color-tone-46505e: #46505e;
+  --color-tone-60656d: #60656d;
+  --color-tone-626b76: #626b76;
+  --color-tone-626b78: #626b78;
+  --color-tone-656970: #656970;
+  --color-tone-71757d: #71757d;
+  --color-tone-747474: #747474;
+  --color-tone-aeb7c4: #aeb7c4;
+  --color-tone-b8c0cc: #b8c0cc;
+  --color-tone-c0c7d1: #c0c7d1;
+  --color-tone-c8c5bf: #c8c5bf;
+  --color-tone-ccc: #ccc;
+  --color-tone-d8d8d8: #d8d8d8;
+  --color-tone-dddddd: #dddddd;
+  --color-tone-ded7ca: #ded7ca;
+  --color-tone-e2e2e2: #e2e2e2;
+  --color-tone-e5dfd4: #e5dfd4;
+  --color-tone-e8e1d6: #e8e1d6;
+  --color-tone-e8e4df: #e8e4df;
+  --color-tone-ededed: #ededed;
+  --color-tone-eeeeee: #eeeeee;
+  --color-tone-f3ecdf: #f3ecdf;
+  --color-tone-f4f4f4: #f4f4f4;
+  --color-tone-f5f3f0: #f5f3f0;
+  --color-tone-f7f7f7: #f7f7f7;
+  --color-tone-faf9f6: #faf9f6;
+  --color-tone-faf9f7: #faf9f7;
+  --color-tone-ff9b9b: #ff9b9b;
+
+  /* GENERAL CONTAINER VARIABLES */
+  --container-width-lg: 76%;
+  --container-width-md: 95%;
+
+  /* BORDER RADIUS VARIABLES */
+  --border-radius-1: 1.2rem;
+  --border-radius-2: 0.8rem;
+  --border-radius-3: 0.5rem;
+
+  /* GENERAL TRANSITION VARIABLE */
+  --transition: all 500ms ease;
+}
+
+html {
+  scroll-behavior: smooth;
+  transition: var(--transition);
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+/* GENERAL CONTAINER CLASS */
+.container {
+  width: var(--container-width-md);
+  /* margin-inline: auto; */
+  max-width: 1920px;
+}
+
+/* GENERAL SECTION STYLES */
+section {
+  padding: 10rem 0;
+}
+
+section > h2 {
+  text-align: center;
+}
+
+section > p {
+  text-align: center;
+  margin: 0.5rem auto 4rem;
+  width: 40%;
+}
+
+/* GENERAL SECTION STYLES */
+a {
+  transition: var(--transition);
+  color: var(--color-white);
+}
+
+/* GENERAL HEADING STYLES */
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+}
+
+h3 {
+  font-size: 1.6rem;
+}
+
+h4 {
+  font-size: 1.1rem;
+}
+
+h5 {
+  font-size: 0.95rem;
+}
+
+h6 {
+  font-size: 0.8rem;
+}
+
+/* GENERAL IMAGES STYLES */
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.service-icon {
+  padding: .3rem;
+  font-size: 2.5rem;
+  color: var(--color-primary);
+  transition: var(--transition);
+}
+
+/* GENERAL BUTTON STYLES */
+.btn {
+  display: inline-block;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 2rem;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-light-text);
+}
+
+.btn:hover {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateY(-0.15rem);
+}
+
+.btn.primary {
+  background: var(--color-primary);
+  color: var(--color-background);
+}
+
+.btn.light {
+  border: 1.5px solid;
+}
+
+.btn.primary:hover {
+  background: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn.sm {
+  padding: 0.5rem 1.2rem;
+}
+
+@media screen and (max-width: 1024px) {
+  body {
+    font-size: 1rem;
+  }
+
+  section {
+    padding: 8rem 0;
+  }
+
+  section > p {
+    width: 72%;
+    margin-bottom: 3rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  h1 {
+    font-size: 2.4rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  h3 {
+    font-size: 1.4rem;
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 0.6rem 0.8rem;
+  }
+
+  section > p {
+    width: var(--container-width-md);
+  }
+}
+
+/* Subtle AOS distances, and content remains accessible with reduced motion. */
+html, body { overflow-x: clip; }
+[data-aos="fade-right"] { transform: translate3d(-24px,0,0); }
+[data-aos="fade-left"] { transform: translate3d(24px,0,0); }
+[data-aos="fade-up"] { transform: translate3d(0,24px,0); }
+[data-aos].aos-animate { transform: none; }
+[data-aos]:focus-within { opacity: 1 !important; transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

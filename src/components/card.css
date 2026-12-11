@@ -1,0 +1,8 @@
+.card {
+  background: var(--color-white);
+  padding: .3rem;
+  border: 2px solid transparent;
+  transition: var(--transition);
+}
+
+

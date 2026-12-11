@@ -1,0 +1,637 @@
+/* ========================================
+   AXIUM HOMEPAGE
+======================================== */
+
+#home {
+  --home-gold-soft: color-mix(
+    in srgb,
+    var(--color-primary) 18%,
+    var(--color-white)
+  );
+
+  --home-gold-hover: color-mix(
+    in srgb,
+    var(--color-primary) 35%,
+    var(--color-white)
+  );
+
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  display: block;
+
+  margin: 4rem 0 0;
+  padding: 0;
+
+  background: var(--color-white);
+  font-family: "Segoe UI", Arial, sans-serif;
+
+  scroll-margin-top: 4rem;
+}
+
+#home * {
+  box-sizing: border-box;
+}
+
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+#home .axium-home-hero {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  min-height: 640px;
+  min-height: clamp(580px, 78svh, 850px);
+
+  padding: 4rem 6%;
+
+  background-color: var(--color-background);
+
+  background-image:
+    linear-gradient(
+      90deg,
+      var(--color-background) 0%,
+      color-mix(
+        in srgb,
+        var(--color-background) 88%,
+        transparent
+      ) 25%,
+      color-mix(
+        in srgb,
+        var(--color-background) 60%,
+        transparent
+      ) 48%,
+      color-mix(
+        in srgb,
+        var(--color-background) 15%,
+        transparent
+      ) 78%,
+      transparent 100%
+    ),
+    url("../../assets/image0 (2).png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#home .home-hero-inner {
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+#home .home-hero-content {
+  width: 100%;
+  max-width: 750px;
+}
+
+
+/* HERO LABEL */
+
+#home .home-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+
+  margin-bottom: 1.5rem;
+
+  color: var(--color-primary);
+
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  line-height: 1.5;
+}
+
+#home .home-eyebrow span {
+  display: block;
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 2px;
+
+  background: var(--color-primary);
+}
+
+
+/* HERO HEADLINE */
+
+#home .home-hero-content h1 {
+  margin: 0 0 1.5rem;
+
+  color: var(--color-light-text);
+  font-family: inherit;
+
+  font-size: clamp(2.8rem, 4.4vw, 5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+#home .home-hero-content h1 span {
+  color: var(--color-primary);
+}
+
+
+/* HERO DESCRIPTION */
+
+#home .home-hero-description {
+  max-width: 530px;
+  margin: 0;
+
+  color: var(--color-light-text);
+
+  font-size: 1.1rem;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   HERO BUTTONS
+======================================== */
+
+#home .axium-home-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+#home .home-quote-btn,
+#home .home-projects-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.8rem;
+
+  min-height: 52px;
+  padding: 0.9rem 1.8rem;
+
+  border: 1px solid transparent;
+  border-radius: 6px;
+
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* REQUEST A QUOTE */
+
+#home .home-quote-btn {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+#home .home-quote-btn:hover {
+  background: color-mix(
+    in srgb,
+    var(--color-primary) 80%,
+    var(--color-white)
+  );
+
+  border-color: var(--color-primary);
+  color: var(--color-background);
+}
+
+
+/* VIEW PROJECTS */
+
+#home .home-projects-btn {
+  background: transparent;
+  border-color: var(--color-light-text);
+  color: var(--color-light-text);
+}
+
+#home .home-projects-btn:hover {
+  background: color-mix(
+    in srgb,
+    var(--color-primary) 15%,
+    transparent
+  );
+
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+
+/* ========================================
+   HERO DETAILS
+======================================== */
+
+#home .home-hero-details {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+#home .home-hero-details span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  color: var(--color-light-text);
+
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+#home .home-hero-details svg {
+  color: var(--color-primary);
+
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+
+/* ========================================
+   SERVICES PREVIEW SECTION
+======================================== */
+
+#home .home-services {
+  width: 100%;
+  padding: 4rem 6%;
+
+  background: var(--color-white);
+}
+
+#home .home-services-inner {
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+
+/* SECTION HEADING */
+
+#home .home-services-heading {
+  text-align: center;
+
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+#home .home-services-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 0.8rem;
+  margin-bottom: 0.8rem;
+
+  color: var(--color-primary);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+#home .home-services-label::before,
+#home .home-services-label::after {
+  content: "";
+
+  width: 30px;
+  height: 1px;
+
+  background: var(--color-primary);
+}
+
+#home .home-services-heading h2 {
+  margin: 0 0 0.8rem;
+
+  color: var(--color-background);
+  font-family: inherit;
+
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -1px;
+}
+
+#home .home-services-heading h2 span {
+  color: var(--color-primary);
+}
+
+#home .home-services-heading p {
+  margin: 0;
+
+  color: var(--color-tone-626b78);
+
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   SERVICE CARDS
+======================================== */
+
+#home .home-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  align-items: stretch;
+  gap: 1.25rem;
+}
+
+#home .home-service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  min-width: 0;
+  text-align: left;
+}
+#home .home-service-check {
+  color: var(--color-primary);
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: .15rem;
+}
+#home .home-service-item h3 {
+  color: var(--color-background);
+  font: inherit;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: .45rem;
+}
+#home .home-service-item p {
+  color: var(--color-tone-626b78);
+  font-size: .93rem;
+  line-height: 1.7;
+}
+#home .home-services-action {
+  text-align: center;
+  margin-top: 2rem;
+}
+#home .home-service-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  padding: .8rem 1.5rem;
+  min-height: 44px;
+  background: var(--color-primary);
+  color: var(--color-background);
+  font-weight: 700;
+  border-radius: var(--border-radius-3);
+  transition: background .25s ease;
+}
+#home .home-service-link:hover {
+  background: var(--home-gold-hover);
+}
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+#home a:focus-visible {
+  outline: 2px solid var(--color-background);
+  outline-offset: 4px;
+}
+
+#home .axium-home-hero a:focus-visible {
+  outline-color: var(--color-primary);
+}
+
+
+
+/* ========================================
+   TABLETS
+======================================== */
+
+@media screen and (max-width: 1024px) {
+
+  #home .axium-home-hero {
+    min-height: 600px;
+    padding: 4rem 6%;
+
+    background-position: 60% center;
+  }
+
+  #home .home-hero-content {
+    max-width: 650px;
+  }
+
+  #home .home-hero-content h1 {
+    font-size: 3.5rem;
+  }
+
+  #home .home-services {
+    padding: 3.5rem 5%;
+  }
+
+  #home .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+}
+
+
+/* ========================================
+   MOBILE DEVICES
+======================================== */
+
+@media screen and (max-width: 600px) {
+
+  #home .axium-home-hero {
+    min-height: 580px;
+
+    padding: 3rem 6%;
+
+    background-image:
+      linear-gradient(
+        90deg,
+        color-mix(
+          in srgb,
+          var(--color-background) 92%,
+          transparent
+        ) 0%,
+        color-mix(
+          in srgb,
+          var(--color-background) 78%,
+          transparent
+        ) 50%,
+        color-mix(
+          in srgb,
+          var(--color-background) 45%,
+          transparent
+        ) 100%
+      ),
+      url("../../assets/image0 (2).png");
+
+    background-position: 65% center;
+  }
+
+  #home .home-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    gap: 0.6rem;
+
+    margin-bottom: 1.2rem;
+  }
+
+  #home .home-eyebrow span {
+    width: 20px;
+  }
+
+  #home .home-hero-content h1 {
+    font-size: clamp(2.3rem, 8vw, 3rem);
+    letter-spacing: -1px;
+    line-height: 1.15;
+
+    margin-bottom: 1.3rem;
+  }
+
+  #home .home-hero-description {
+    font-size: 0.95rem;
+    line-height: 1.75;
+  }
+
+  #home .axium-home-buttons {
+    gap: 0.7rem;
+    margin-top: 1.7rem;
+  }
+
+  #home .home-quote-btn,
+  #home .home-projects-btn {
+    padding: 0.8rem 1rem;
+    min-height: 48px;
+
+    font-size: 0.85rem;
+    gap: 0.5rem;
+  }
+
+
+  /* MOBILE HERO DETAILS */
+
+  #home .home-hero-details {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 0.7rem;
+    margin-top: 1.8rem;
+  }
+
+  #home .home-hero-details span {
+    font-size: 0.75rem;
+    gap: 0.35rem;
+    white-space: nowrap;
+  }
+
+  #home .home-hero-details svg {
+    font-size: 1rem;
+  }
+
+
+  /* MOBILE SERVICES */
+
+  #home .home-services {
+    padding: 2.8rem 5%;
+  }
+
+  #home .home-services-heading {
+    margin-bottom: 1.8rem;
+  }
+
+  #home .home-services-label {
+    font-size: 0.65rem;
+    letter-spacing: 1.8px;
+  }
+
+  #home .home-services-heading h2 {
+    font-size: 1.9rem;
+    letter-spacing: -0.7px;
+  }
+
+  #home .home-services-heading p {
+    font-size: 0.9rem;
+  }
+
+  #home .home-services-grid {
+    gap: 0.8rem;
+  }
+
+
+
+
+
+
+  #home .home-service-link {
+    font-size: 0.8rem;
+    gap: 0.4rem;
+
+    min-height: 44px;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE DEVICES
+======================================== */
+
+@media screen and (max-width: 380px) {
+
+  #home .home-hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  #home .axium-home-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  #home .home-quote-btn,
+  #home .home-projects-btn {
+    width: 100%;
+  }
+
+  #home .home-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #home *,
+  #home *::before,
+  #home *::after {
+    transition: none;
+  }
+
+}
+@media (max-width: 600px) {
+ #home .home-services-grid { grid-template-columns: 1fr; gap: 1.35rem; }
+ #home .home-service-item h3 { font-size: 1.05rem; }
+ #home .home-hero-details { gap: .55rem; }
+ #home .home-hero-details span { font-size: clamp(.67rem, 2.8vw, .75rem); }
+}
